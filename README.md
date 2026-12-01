@@ -21,7 +21,7 @@
 
 ## 2. Use Case Diagram
 
-![Use Case Diagram Perpustakaan Mini](images/use-case.png)
+![Use Case Diagram Perpustakaan Mini](imagesuse-case.png)
 
 * **Aktor:** Petugas Perpustakaan
 * **Use Case Utama:** Menambah Data Buku, Menampilkan Data Buku, Mengubah Data Buku, Menghapus Data Buku, Meminjam Buku, dan Mengembalikan Buku.
