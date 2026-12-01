@@ -32,7 +32,7 @@
 
 ## 3. Rancangan UI (Mockup Figma)
 
-![Rancangan UI Mobile Perpustakaan Mini](images/ui-mockup.png)
+![Rancangan UI Mobile Perpustakaan Mini](imagesui-mockup.png)
 
 1. **Beranda / Daftar Buku:** Menampilkan daftar buku, kolom pencarian nomor/judul, filter status (`Semua`, `Tersedia`, `Dipinjam`), dan tombol tambah buku (`+`).
 2. **Tambah Buku:** Form input judul buku dan nama penulis dengan keterangan status awal otomatis `Tersedia`.
