@@ -265,4 +265,4 @@ public class PerpustakaanMini {
 }
 ```
 
-**![Output Coding](images/output.png)**
+**![Output Coding](imagesoutput.png)**
