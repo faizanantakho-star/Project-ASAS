@@ -34,13 +34,79 @@
 
 ![Rancangan UI Mobile Perpustakaan Mini](imagesui-mockup.png)
 
-1. **Beranda / Daftar Buku:** Menampilkan daftar buku, kolom pencarian nomor/judul, filter status (`Semua`, `Tersedia`, `Dipinjam`), dan tombol tambah buku (`+`).
-2. **Tambah Buku:** Form input judul buku dan nama penulis dengan keterangan status awal otomatis `Tersedia`.
-3. **Ubah Buku:** Form pembaruan judul dan penulis buku dengan status buku yang dikunci agar tidak dapat diubah manual.
-4. **Hapus Buku:** Dialog konfirmasi penghapusan buku beserta peringatan penolakan apabila buku masih berstatus `Dipinjam`.
-5. **Sirkulasi Buku:** Halaman pemrosesan peminjaman (`Proses Pinjam`) dan pengembalian (`Proses Kembalikan`) beserta notifikasi validasi status.
+### 1. Beranda / Daftar Buku
+![Beranda / Daftar Buku](UI1.png)
+* **Ringkasan Koleksi:** Menampilkan kartu biru berisi statistik total koleksi (24 buku), jumlah buku tersedia (18), dan jumlah buku dipinjam (6).
+* **Pencarian & Filter:** Dilengkapi kolom pencarian berdasarkan nomor urut atau judul buku, serta tiga tombol filter cepat (**Semua**, **Tersedia**, dan **Dipinjam**).
+* **Daftar Koleksi & Aksi:** Menampilkan kartu buku berisi nomor koleksi (`001`, `002`), judul, penulis, lencana status (*Tersedia* hijau / *Dipinjam* kuning), serta ikon aksi ubah (pensil) dan hapus (tempat sampah).
+* **Navigasi & Tambah Data:** Memiliki tombol aksi mengambang (**+**) di pojok kanan bawah untuk membuka form tambah buku, serta navigasi bawah (*Daftar Buku* dan *Sirkulasi*).[cite: 1]
 
 ---
+
+### 2. Ubah Data Buku
+![Ubah Data Buku](UI2.png)
+* **Identitas & Form Input:** Menampilkan badge nomor identitas buku (`BUKU #001`) di atas kolom input yang dapat diedit untuk **Judul Buku** dan **Nama Penulis**.
+* **Status Terkunci:** Kolom **Status Buku** dilengkapi ikon gembok dan keterangan *(Tidak dapat diubah di menu ini)* untuk mencegah perubahan status secara manual di luar transaksi peminjaman/pengembalian.
+* **Tombol Aksi:** Menyediakan tombol **Batal** dan **Simpan Perubahan** di bagian bawah layar.[cite: 2]
+
+---
+
+### 3. Hapus Data Buku
+![Hapus Data Buku](UI3.png)
+* **Dialog Konfirmasi:** Muncul dalam bentuk *pop-up modal* di tengah layar dengan ikon tempat sampah dan pertanyaan konfirmasi judul buku yang dipilih (`'Black Clover'`).
+* **Peringatan Validasi Status:** Menampilkan kotak peringatan merah (*"Buku Sedang Dipinjam - Gagal! Kembalikan buku terlebih dahulu."*) ketika buku yang ingin dihapus masih berstatus **Dipinjam**.
+* **Penguncian Tombol Hapus:** Tombol **Ya, Hapus** dinonaktifkan (berwarna abu-abu) sehingga petugas hanya dapat menekan **Batal** sampai buku dikembalikan.[cite: 3]
+
+---
+
+### 4. Sirkulasi Buku – Halaman Pemrosesan Pinjam
+![Sirkulasi Buku – Halaman Pemrosesan Pinjam](UI4.png)
+* **Tab Mode Sirkulasi:** Dilengkapi pemilih mode **Peminjaman** dan **Pengembalian** di bagian atas halaman.
+* **Pencarian & Detail Buku:** Menampilkan kolom pencarian buku dan kartu **Detail buku** hasil pencarian yang memuat nomor koleksi (`002`), judul, penulis, serta status saat ini.
+* **Tombol Eksekusi:** Memiliki tombol utama **Proses Pinjam** di bawah bagian *Tindakan sirkulasi* untuk memproses transaksi peminjaman.[cite: 4]
+
+---
+
+### 5. Sirkulasi Buku – Notifikasi Validasi Belum Pilih Buku (Pinjam)
+![Sirkulasi Buku – Notifikasi Validasi Belum Pilih Buku (Pinjam)](UI5.png)
+* **Peringatan Validasi Input/Status:** Menampilkan banner notifikasi kesalahan berwarna merah muda di bagian bawah layar (*"Pesan Kesalahan: Pilih Buku Yang Ingin Dipilih"*) ketika petugas menekan tombol **Proses Pinjam** tanpa memilih kartu buku terlebih dahulu.[cite: 5]
+
+---
+
+### 6. Peminjaman – Pemilihan Kartu Buku
+![Peminjaman – Pemilihan Kartu Buku](UI6.png)
+* **Status Seleksi Kartu:** Kartu **Detail buku** (`002 - Black Clover`) berubah warna menjadi ungu sebagai tanda bahwa item buku tersebut telah dipilih/diklik oleh petugas sebelum menekan tombol **Proses Pinjam**.[cite: 6]
+
+---
+
+### 7. Peminjaman – Validasi Buku Sudah Dipinjam
+![Peminjaman – Validasi Buku Sudah Dipinjam](UI7.png)
+* **Notifikasi Penolakan Peminjaman:** Ketika petugas menekan tombol **Proses Pinjam** pada buku yang terpilih namun statusnya sudah **Dipinjam**, muncul banner merah muda di bagian bawah layar bertuliskan *"Pesan Kesalahan: Buku sedang dipinjam"* untuk mencegah peminjaman ganda.[cite: 7]
+
+---
+
+### 8. Pengembalian – Tampilan Awal Tab Pengembalian
+![Pengembalian – Tampilan Awal Tab Pengembalian](UI8.png)
+* **Perpindahan Mode:** Tab atas berpindah dari *Peminjaman* ke **Pengembalian**, dan tombol aksi utama berubah menjadi **Proses Pengembalian**.
+* **Kartu Belum Dipilih:** Kartu buku `Black Clover` masih berwarna putih (belum aktif/terpilih) setelah hasil pencarian ditampilkan.[cite: 8]
+
+---
+
+### 9. Pengembalian – Validasi Belum Memilih Buku
+![Pengembalian – Validasi Belum Memilih Buku](UI9.png)
+* **Notifikasi Wajib Pilih Buku:** Jika petugas langsung menekan **Proses Pengembalian** saat kartu buku masih berwarna putih (belum diklik), sistem menampilkan banner peringatan *"Pesan Kesalahan: Pilih Buku Yang Ingin Dipilih"*.[cite: 9]
+
+---
+
+### 10. Pengembalian – Pemilihan Kartu Buku
+![Pengembalian – Pemilihan Kartu Buku](UI10.png)
+* **Aktivasi Kartu Buku:** Petugas menekan kartu buku `Black Clover` hingga berubah menjadi ungu sebagai konfirmasi buku yang akan diproses pengembaliannya, lalu siap menekan tombol **Proses Pengembalian**.[cite: 10]
+
+---
+
+### 11. Pengembalian – Dialog Konfirmasi Pengembalian
+![Pengembalian – Dialog Konfirmasi Pengembalian](UI11.png)
+* **Pop-up Konfirmasi Akhir:** Setelah menekan **Proses Pengembalian** pada buku yang valid, muncul *modal dialog* **Ajukan Pengembalian Buku** dengan pertanyaan *"Apakah Anda yakin ingin Mengembalikan 'Black Clover'?"* serta pilihan tombol **Kembalikan** (hijau) untuk menyelesaikan transaksi dan mengubah status buku kembali menjadi *Tersedia*, atau **Batal** untuk membatalkan proses.[cite: 11]
 
 ## 4. Source Code (`PerpustakaanMini.java`)
 
