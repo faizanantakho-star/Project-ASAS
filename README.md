@@ -32,8 +32,6 @@
 
 ## 3. Rancangan UI (Mockup Figma)
 
-![Rancangan UI Mobile Perpustakaan Mini](imagesui-mockup.png)
-
 ### 1. Beranda / Daftar Buku
 ![Beranda / Daftar Buku](UI1.png)
 * **Ringkasan Koleksi:** Menampilkan kartu biru berisi statistik total koleksi (24 buku), jumlah buku tersedia (18), dan jumlah buku dipinjam (6).
