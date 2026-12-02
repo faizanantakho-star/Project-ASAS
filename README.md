@@ -106,8 +106,8 @@
 ![Pengembalian – Dialog Konfirmasi Pengembalian](UI11.png)
 * **Pop-up Konfirmasi Akhir:** Setelah menekan **Proses Pengembalian** pada buku yang valid, muncul *modal dialog* **Ajukan Pengembalian Buku** dengan pertanyaan *"Apakah Anda yakin ingin Mengembalikan 'Black Clover'?"* serta pilihan tombol **Kembalikan** (hijau) untuk menyelesaikan transaksi dan mengubah status buku kembali menjadi *Tersedia*, atau **Batal** untuk membatalkan proses.[cite: 11]
 
-* https://www.figma.com/proto/5gPEUWVZbZR8tQKPqzqHdo/Untitled?node-id=15-2&p=f&t=OYihgPC9Q0U5jRXF-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
-Berikut adalah Link dari Figma saya
+*Berikut adalah Link dari Figma saya:
+https://www.figma.com/proto/5gPEUWVZbZR8tQKPqzqHdo/Untitled?node-id=15-2&p=f&t=OYihgPC9Q0U5jRXF-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
 
 ## 4. Source Code (`PerpustakaanMini.java`)
 
